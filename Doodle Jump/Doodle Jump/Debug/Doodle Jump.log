@@ -1,0 +1,10 @@
+﻿  Doodle Jump.cpp
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(12,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(47,15): warning C4305: '+=': truncation from 'double' to 'float'
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(48,14): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(55,39): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(63,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(63,27): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(69,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\game projects\Doodle Jump\Doodle Jump\Doodle Jump\Doodle Jump.cpp(69,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Doodle Jump.vcxproj -> D:\game projects\Doodle Jump\Doodle Jump\Debug\Doodle Jump.exe
