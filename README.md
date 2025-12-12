@@ -19,7 +19,7 @@ The player controls a character that jumps upward by landing on platforms while 
 
 📂 Project Structure
 
-/your-project-folder
+project-folder
 
 │── images/
 
@@ -36,17 +36,16 @@ The player controls a character that jumps upward by landing on platforms while 
 
 🛠️ Requirements
 
-Make sure you have:
 
-C++ Compiler (GCC, Clang, MSVC)
+⚫ C++ Compiler (GCC, Clang, MSVC)
 
-SFML 2.5+ installed
+⚫ SFML 2.5+ installed
 
-Graphics
+     Graphics
 
-Window
+     Window
 
-System
+     System
 
 🎮 Controls
 
@@ -82,5 +81,4 @@ Add sound effects
 Add enemies or moving platforms
 
 Add menu UI
-
-Add animations
+ 
